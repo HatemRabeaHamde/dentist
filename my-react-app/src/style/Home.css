@@ -1,0 +1,103 @@
+/* الهيرو سيكشن */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    color: white;
+  }
+  
+  .hero-section .carousel-item {
+    height: 80vh;
+  }
+  
+  .slider-1 {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('../imgs/Ahmed.jpg');
+    background-size: cover;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .slider-2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('../imgs/Ahmed.jpg');
+    background-size: cover;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+  
+  .hero-section h1 span {
+    color: #17a2b8;
+  }
+  
+  .hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* الخدمات السريعة */
+  .service-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  }
+  
+  .service-icon {
+    color: #17a2b8;
+    margin-bottom: 1rem;
+  }
+  
+  /* قسم لماذا نحن */
+  .section-title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+  }
+  
+  .section-title span {
+    color: #17a2b8;
+  }
+  
+  .features-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .features-list li {
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .features-list svg {
+    margin-left: 15px;
+    color: #17a2b8;
+  }
+  
+  /* قسم الطوارئ */
+  .emergency-section {
+    background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+    padding: 80px 0;
+  }
+  
+  /* التنسيقات العامة */
+  .cta-button {
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-top: 20px;
+  }

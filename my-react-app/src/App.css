@@ -1,0 +1,40 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Cairo:wght@200..1000&family=Jersey+10&family=Lexend+Deca:wght@100..900&family=Marcellus&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+html , body{
+  padding: 0;
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color : #D4E4F4 !important;
+}
+
+.App {
+  width: 100% ;
+  direction: rtl ;
+  font-family: "Cairo", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+  background-color: #689aa838;
+}
+
+img{
+  width: 50px;
+  
+}
+
+hr{
+  width: 67%;
+  border: 9px solid black;
+}
+
+.custom-navbar {
+  background-color: #2977D5 !important;
+}
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link,
+.custom-navbar .dropdown-toggle {
+  color: white !important;
+}
